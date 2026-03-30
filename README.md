@@ -1,2 +1,2 @@
 ## Notes
-- Define the port 
+- Define environment variable/s.
